@@ -1,0 +1,151 @@
+song,snr_db,clip_s,start_s,prediction,correct,score,runner_up,offset_err_s,query_time_s
+Across The Universe,clean,5.0,158.3,Across The Universe,1,398,6,0.07,0.58
+Across The Universe,0.0,5.0,158.3,Across The Universe,1,8,6,0.07,0.4
+Across The Universe,-5.0,5.0,158.3,Something,0,5,5,129.13,0.39
+Help!,clean,5.0,105.8,Help!,1,207,4,0.05,0.42
+Help!,0.0,5.0,105.8,I_ll Follow The Sun,0,5,5,10.85,0.39
+Help!,-5.0,5.0,105.8,Within You Without You,0,5,5,111.75,0.52
+Within You Without You,clean,5.0,244.4,Within You Without You,1,401,5,0.05,0.48
+Within You Without You,0.0,5.0,244.4,Within You Without You,1,6,5,0.05,0.55
+Within You Without You,-5.0,5.0,244.4,Within You Without You,1,7,6,0.05,0.37
+Don_t Stop Me Now,clean,5.0,38.0,Don_t Stop Me Now,1,288,5,0.04,0.57
+Don_t Stop Me Now,0.0,5.0,38.0,Don_t Stop Me Now,1,7,7,0.04,0.56
+Don_t Stop Me Now,-5.0,5.0,38.0,Don_t Stop Me Now,1,5,5,112.56,0.54
+I Want To Hold Your Hand,clean,5.0,35.4,I Want To Hold Your Hand,1,997,5,0.04,0.38
+I Want To Hold Your Hand,0.0,5.0,35.4,I Want To Hold Your Hand,1,7,5,0.04,0.38
+I Want To Hold Your Hand,-5.0,5.0,35.4,Eleanor Rigby,0,5,5,4.64,0.43
+Never Gonna Give You Up,clean,5.0,112.8,Never Gonna Give You Up,1,844,6,0.04,0.39
+Never Gonna Give You Up,0.0,5.0,112.8,Never Gonna Give You Up,1,6,5,0.04,0.38
+Never Gonna Give You Up,-5.0,5.0,112.8,Never Gonna Give You Up,1,5,5,0.04,0.41
+Yesterday,clean,5.0,23.0,Yesterday,1,298,4,0.0,0.43
+Yesterday,0.0,5.0,23.0,A Day In The Life,0,5,5,139.4,0.38
+Yesterday,-5.0,5.0,23.0,Across The Universe,0,5,5,81.8,0.37
+Bohemian Rhapsody,clean,5.0,126.6,Bohemian Rhapsody,1,615,5,0.03,0.39
+Bohemian Rhapsody,0.0,5.0,126.6,Bohemian Rhapsody,1,7,5,0.03,0.37
+Bohemian Rhapsody,-5.0,5.0,126.6,Across The Universe,0,5,5,12.03,0.62
+With A Little Help From My Friends,clean,5.0,137.2,With A Little Help From My Friends,1,161,5,0.04,0.38
+With A Little Help From My Friends,0.0,5.0,137.2,With A Little Help From My Friends,1,7,5,0.04,0.38
+With A Little Help From My Friends,-5.0,5.0,137.2,Within You Without You,0,5,5,26.16,0.38
+"Hello, Goodbye",clean,5.0,190.5,"Hello, Goodbye",1,730,5,0.08,0.46
+"Hello, Goodbye",0.0,5.0,190.5,"Hello, Goodbye",1,10,5,0.08,0.42
+"Hello, Goodbye",-5.0,5.0,190.5,"Hello, Goodbye",1,7,7,0.08,0.5
+Eight Days A Week,clean,5.0,80.3,Eight Days A Week,1,766,7,0.09,0.39
+Eight Days A Week,0.0,5.0,80.3,Let It Be,0,5,5,91.31,0.5
+Eight Days A Week,-5.0,5.0,80.3,Eight Days A Week,1,6,5,0.09,0.48
+Radio Ga Ga,clean,5.0,193.2,Radio Ga Ga,1,216,4,0.05,0.49
+Radio Ga Ga,0.0,5.0,193.2,Radio Ga Ga,1,8,7,0.05,0.47
+Radio Ga Ga,-5.0,5.0,193.2,Let It Be,0,6,5,73.15,0.47
+Sgt. Pepper_s Lonely Hearts Club Band,clean,5.0,36.1,Sgt. Pepper_s Lonely Hearts Club Band,1,449,5,0.09,0.39
+Sgt. Pepper_s Lonely Hearts Club Band,0.0,5.0,36.1,Sgt. Pepper_s Lonely Hearts Club Band,1,7,6,0.09,0.37
+Sgt. Pepper_s Lonely Hearts Club Band,-5.0,5.0,36.1,A Day In The Life,0,5,5,29.29,0.37
+Let It Be,clean,5.0,115.4,Let It Be,1,310,5,0.01,0.42
+Let It Be,0.0,5.0,115.4,Yesterday,0,6,6,34.81,0.54
+Let It Be,-5.0,5.0,115.4,Let It Be,1,5,5,88.79,0.38
+You Really Got A Hold On Me,clean,5.0,54.1,You Really Got A Hold On Me,1,602,5,0.05,0.41
+You Really Got A Hold On Me,0.0,5.0,54.1,She Said She Said,0,5,5,33.05,0.37
+You Really Got A Hold On Me,-5.0,5.0,54.1,While My Guitar Gently Weeps,0,7,5,179.35,0.39
+I Saw Her Standing There,clean,5.0,111.8,I Saw Her Standing There,1,218,5,0.03,0.43
+I Saw Her Standing There,0.0,5.0,111.8,A Day In The Life,0,5,5,20.63,0.45
+I Saw Her Standing There,-5.0,5.0,111.8,A Day In The Life,0,5,5,102.23,0.43
+The Long And Winding Road,clean,5.0,190.0,The Long And Winding Road,1,223,5,0.02,0.52
+The Long And Winding Road,0.0,5.0,190.0,Within You Without You,0,5,5,53.02,0.45
+The Long And Winding Road,-5.0,5.0,190.0,Revolution,0,5,5,81.78,0.39
+Taxman,clean,5.0,96.1,Taxman,1,333,5,0.09,0.41
+Taxman,0.0,5.0,96.1,I_ll Follow The Sun,0,5,4,33.71,0.38
+Taxman,-5.0,5.0,96.1,Something,0,5,5,62.69,0.38
+Eleanor Rigby,clean,5.0,74.8,Eleanor Rigby,1,312,6,0.02,0.5
+Eleanor Rigby,0.0,5.0,74.8,Eleanor Rigby,1,6,5,0.02,0.43
+Eleanor Rigby,-5.0,5.0,74.8,I Want To Hold Your Hand,0,5,5,25.42,0.41
+I_ll Follow The Sun,clean,5.0,6.6,I_ll Follow The Sun,1,459,4,0.03,0.38
+I_ll Follow The Sun,0.0,5.0,6.6,I_ll Follow The Sun,1,12,5,0.03,0.39
+I_ll Follow The Sun,-5.0,5.0,6.6,Two Of Us,0,5,5,162.83,0.44
+Something,clean,5.0,91.3,Something,1,872,5,0.05,0.43
+Something,0.0,5.0,91.3,Something,1,9,6,0.05,0.39
+Something,-5.0,5.0,91.3,Let It Be,0,5,5,111.65,0.51
+I Want It All,clean,5.0,92.3,I Want It All,1,794,4,0.05,0.48
+I Want It All,0.0,5.0,92.3,I Want It All,1,12,6,0.05,0.42
+I Want It All,-5.0,5.0,92.3,While My Guitar Gently Weeps,0,8,7,53.25,0.55
+We Are The Champions,clean,5.0,141.5,We Are The Champions,1,314,4,0.07,0.58
+We Are The Champions,0.0,5.0,141.5,We Are The Champions,1,7,6,0.07,0.54
+We Are The Champions,-5.0,5.0,141.5,A Hard Day_s Night,0,6,5,35.87,0.55
+She Said She Said,clean,5.0,76.9,She Said She Said,1,735,4,0.1,0.56
+She Said She Said,0.0,5.0,76.9,She Said She Said,1,11,5,0.1,0.53
+She Said She Said,-5.0,5.0,76.9,She Said She Said,1,7,6,0.1,0.54
+Revolution,clean,5.0,157.6,Revolution,1,513,4,0.02,0.35
+Revolution,0.0,5.0,157.6,Never Gonna Give You Up,0,4,4,20.18,0.53
+Revolution,-5.0,5.0,157.6,Sgt. Pepper_s Lonely Hearts Club Band,0,6,5,41.82,0.54
+Drive My Car,clean,5.0,126.4,Drive My Car,1,227,5,0.05,0.36
+Drive My Car,0.0,5.0,126.4,Within You Without You,0,5,5,94.45,0.37
+Drive My Car,-5.0,5.0,126.4,I Want To Hold Your Hand,0,5,5,11.65,0.37
+Back In The U.S.S.R.,clean,5.0,32.9,Back In The U.S.S.R.,1,319,5,0.09,0.35
+Back In The U.S.S.R.,0.0,5.0,32.9,Never Gonna Give You Up,0,5,5,23.11,0.37
+Back In The U.S.S.R.,-5.0,5.0,32.9,A Day In The Life,0,5,5,84.89,0.37
+I Am The Walrus,clean,5.0,139.7,I Am The Walrus,1,819,5,0.07,0.42
+I Am The Walrus,0.0,5.0,139.7,Never Gonna Give You Up,0,6,5,96.67,0.41
+I Am The Walrus,-5.0,5.0,139.7,I Want To Hold Your Hand,0,6,6,23.87,0.53
+While My Guitar Gently Weeps,clean,5.0,208.8,While My Guitar Gently Weeps,1,258,7,0.02,0.48
+While My Guitar Gently Weeps,0.0,5.0,208.8,While My Guitar Gently Weeps,1,13,6,0.02,0.37
+While My Guitar Gently Weeps,-5.0,5.0,208.8,Two Of Us,0,6,5,139.98,0.36
+Killer Queen,clean,5.0,167.9,Killer Queen,1,335,5,0.09,0.43
+Killer Queen,0.0,5.0,167.9,Killer Queen,1,11,5,0.09,0.39
+Killer Queen,-5.0,5.0,167.9,Something,0,5,5,104.11,0.37
+I_ve Got A Feeling,clean,5.0,142.6,I_ve Got A Feeling,1,584,5,0.05,0.37
+I_ve Got A Feeling,0.0,5.0,142.6,I_ve Got A Feeling,1,8,7,0.05,0.37
+I_ve Got A Feeling,-5.0,5.0,142.6,Killer Queen,0,6,6,25.85,0.53
+Hey Jude,clean,5.0,65.8,Hey Jude,1,221,4,0.01,0.41
+Hey Jude,0.0,5.0,65.8,Across The Universe,0,5,5,18.39,0.37
+Hey Jude,-5.0,5.0,65.8,You Really Got A Hold On Me,0,6,5,75.01,0.36
+We Can Work It Out,clean,5.0,83.5,We Can Work It Out,1,1054,6,0.1,0.38
+We Can Work It Out,0.0,5.0,83.5,We Can Work It Out,1,18,4,0.1,0.38
+We Can Work It Out,-5.0,5.0,83.5,We Can Work It Out,1,8,6,0.1,0.52
+A Day In The Life,clean,5.0,252.5,A Day In The Life,1,1319,5,0.08,0.4
+A Day In The Life,0.0,5.0,252.5,A Day In The Life,1,9,6,0.08,0.53
+A Day In The Life,-5.0,5.0,252.5,Eight Days A Week,0,6,5,152.52,0.38
+Love Me Do,clean,5.0,96.7,Love Me Do,1,919,5,0.09,0.4
+Love Me Do,0.0,5.0,96.7,Love Me Do,1,11,5,0.09,0.37
+Love Me Do,-5.0,5.0,96.7,Love Me Do,1,6,6,0.09,0.37
+Two Of Us,clean,5.0,41.1,Two Of Us,1,329,4,0.06,0.37
+Two Of Us,0.0,5.0,41.1,Let It Be,0,6,5,74.14,0.39
+Two Of Us,-5.0,5.0,41.1,A Hard Day_s Night,0,6,5,2.94,0.5
+A Hard Day_s Night,clean,5.0,31.1,A Hard Day_s Night,1,1171,5,0.06,0.39
+A Hard Day_s Night,0.0,5.0,31.1,A Hard Day_s Night,1,11,6,0.06,0.47
+A Hard Day_s Night,-5.0,5.0,31.1,Love Me Do,0,5,5,66.66,0.37
+We Will Rock You,clean,5.0,99.1,We Will Rock You,1,152,5,0.11,0.36
+We Will Rock You,0.0,5.0,99.1,Helter Skelter,0,6,6,17.49,0.39
+We Will Rock You,-5.0,5.0,99.1,Eight Days A Week,0,6,5,80.89,0.38
+Can_t Buy Me Love,clean,5.0,74.8,Can_t Buy Me Love,1,273,5,0.0,0.59
+Can_t Buy Me Love,0.0,5.0,74.8,Day Tripper,0,6,6,50.0,0.56
+Can_t Buy Me Love,-5.0,5.0,74.8,Hey Jude,0,6,5,257.6,0.55
+Get Back,clean,5.0,70.5,Get Back,1,240,5,0.08,0.49
+Get Back,0.0,5.0,70.5,Get Back,1,9,6,0.08,0.4
+Get Back,-5.0,5.0,70.5,I Want To Hold Your Hand,0,5,5,13.12,0.43
+In My Life,clean,5.0,93.1,In My Life,1,222,5,0.05,0.38
+In My Life,0.0,5.0,93.1,In My Life,1,11,5,0.05,0.4
+In My Life,-5.0,5.0,93.1,Across The Universe,0,5,5,78.65,0.39
+Under Pressure,clean,5.0,11.3,Under Pressure,1,191,4,0.05,0.36
+Under Pressure,0.0,5.0,11.3,I Saw Her Standing There,0,5,5,89.75,0.43
+Under Pressure,-5.0,5.0,11.3,I Want To Hold Your Hand,0,5,5,94.35,0.41
+Norwegian Wood (This Bird Has Flown),clean,5.0,89.3,Norwegian Wood (This Bird Has Flown),1,321,4,0.07,0.43
+Norwegian Wood (This Bird Has Flown),0.0,5.0,89.3,Never Gonna Give You Up,0,5,5,64.27,0.37
+Norwegian Wood (This Bird Has Flown),-5.0,5.0,89.3,Can_t Buy Me Love,0,5,5,11.07,0.37
+Lucy In The Sky With Diamonds,clean,5.0,16.5,Lucy In The Sky With Diamonds,1,231,5,0.06,0.41
+Lucy In The Sky With Diamonds,0.0,5.0,16.5,Lucy In The Sky With Diamonds,1,14,5,0.06,0.37
+Lucy In The Sky With Diamonds,-5.0,5.0,16.5,Revolution,0,5,5,23.66,0.37
+Penny Lane,clean,5.0,58.7,Penny Lane,1,106,6,0.09,0.39
+Penny Lane,0.0,5.0,58.7,Crazy Little Thing Called Love,0,6,5,59.49,0.4
+Penny Lane,-5.0,5.0,58.7,A Day In The Life,0,5,5,15.09,0.37
+Crazy Little Thing Called Love,clean,5.0,133.8,Crazy Little Thing Called Love,1,551,4,0.0,0.38
+Crazy Little Thing Called Love,0.0,5.0,133.8,Crazy Little Thing Called Love,1,8,5,0.0,0.42
+Crazy Little Thing Called Love,-5.0,5.0,133.8,Help!,0,5,5,72.8,0.39
+Helter Skelter,clean,5.0,233.9,Helter Skelter,1,1044,5,0.1,0.39
+Helter Skelter,0.0,5.0,233.9,A Day In The Life,0,6,6,9.1,0.41
+Helter Skelter,-5.0,5.0,233.9,Helter Skelter,1,6,6,138.9,0.38
+Blackbird,clean,5.0,112.8,Blackbird,1,209,5,0.03,0.36
+Blackbird,0.0,5.0,112.8,I Saw Her Standing There,0,6,5,22.63,0.39
+Blackbird,-5.0,5.0,112.8,Revolution,0,5,5,16.77,0.38
+Somebody To Love,clean,5.0,220.0,Somebody To Love,1,606,6,0.04,0.41
+Somebody To Love,0.0,5.0,220.0,Somebody To Love,1,10,5,0.04,0.55
+Somebody To Love,-5.0,5.0,220.0,Never Gonna Give You Up,0,5,5,51.56,0.48
+Day Tripper,clean,5.0,74.9,Day Tripper,1,208,5,0.07,0.42
+Day Tripper,0.0,5.0,74.9,Day Tripper,1,6,5,0.07,0.43
+Day Tripper,-5.0,5.0,74.9,Never Gonna Give You Up,0,5,5,9.93,0.46

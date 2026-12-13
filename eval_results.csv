@@ -1,0 +1,151 @@
+song,snr_db,clip_s,start_s,prediction,correct,score,runner_up,offset_err_s,query_time_s
+We Can Work It Out,clean,10.0,118.9,We Can Work It Out,1,1218,6,0.06,1.02
+We Can Work It Out,10.0,10.0,118.9,We Can Work It Out,1,118,7,0.06,0.83
+We Can Work It Out,0.0,10.0,118.9,We Can Work It Out,1,24,8,0.06,1.02
+A Hard Day_s Night,clean,10.0,0.2,A Hard Day_s Night,1,629,7,0.02,0.8
+A Hard Day_s Night,10.0,10.0,0.2,A Hard Day_s Night,1,67,7,0.02,0.81
+A Hard Day_s Night,0.0,10.0,0.2,A Hard Day_s Night,1,11,9,0.02,0.81
+Lucy In The Sky With Diamonds,clean,10.0,187.8,Lucy In The Sky With Diamonds,1,1107,7,0.03,0.93
+Lucy In The Sky With Diamonds,10.0,10.0,187.8,Lucy In The Sky With Diamonds,1,151,8,0.03,0.83
+Lucy In The Sky With Diamonds,0.0,10.0,187.8,Lucy In The Sky With Diamonds,1,26,8,0.03,0.81
+"Hello, Goodbye",clean,10.0,126.7,"Hello, Goodbye",1,1510,6,0.06,0.84
+"Hello, Goodbye",10.0,10.0,126.7,"Hello, Goodbye",1,173,7,0.06,0.85
+"Hello, Goodbye",0.0,10.0,126.7,"Hello, Goodbye",1,31,8,0.06,0.83
+Somebody To Love,clean,10.0,92.8,Somebody To Love,1,945,6,0.01,0.92
+Somebody To Love,10.0,10.0,92.8,Somebody To Love,1,96,6,0.01,0.78
+Somebody To Love,0.0,10.0,92.8,Somebody To Love,1,23,8,0.01,0.78
+Eleanor Rigby,clean,10.0,61.9,Eleanor Rigby,1,1813,5,0.06,0.97
+Eleanor Rigby,10.0,10.0,61.9,Eleanor Rigby,1,51,7,0.06,0.87
+Eleanor Rigby,0.0,10.0,61.9,Eleanor Rigby,1,17,7,0.06,0.91
+A Day In The Life,clean,10.0,267.7,A Day In The Life,1,369,6,0.09,0.56
+A Day In The Life,10.0,10.0,267.7,I Want It All,0,10,7,128.49,1.07
+A Day In The Life,0.0,10.0,267.7,I Want It All,0,8,7,49.29,0.86
+Love Me Do,clean,10.0,12.0,Love Me Do,1,1775,6,0.02,0.81
+Love Me Do,10.0,10.0,12.0,Love Me Do,1,129,7,0.02,0.81
+Love Me Do,0.0,10.0,12.0,Love Me Do,1,21,7,0.02,0.77
+Within You Without You,clean,10.0,72.7,Within You Without You,1,437,6,0.09,1.03
+Within You Without You,10.0,10.0,72.7,Within You Without You,1,24,7,0.11,0.82
+Within You Without You,0.0,10.0,72.7,Within You Without You,1,9,9,0.11,1.13
+Crazy Little Thing Called Love,clean,10.0,108.0,Crazy Little Thing Called Love,1,1705,7,0.05,0.8
+Crazy Little Thing Called Love,10.0,10.0,108.0,Crazy Little Thing Called Love,1,79,6,0.05,0.77
+Crazy Little Thing Called Love,0.0,10.0,108.0,Crazy Little Thing Called Love,1,25,7,0.05,0.85
+Revolution,clean,10.0,84.3,Revolution,1,482,6,0.06,0.78
+Revolution,10.0,10.0,84.3,Revolution,1,87,8,0.06,0.8
+Revolution,0.0,10.0,84.3,Revolution,1,15,8,0.06,0.85
+Sgt. Pepper_s Lonely Hearts Club Band,clean,10.0,45.4,Sgt. Pepper_s Lonely Hearts Club Band,1,887,7,0.01,0.83
+Sgt. Pepper_s Lonely Hearts Club Band,10.0,10.0,45.4,Sgt. Pepper_s Lonely Hearts Club Band,1,29,7,0.01,0.91
+Sgt. Pepper_s Lonely Hearts Club Band,0.0,10.0,45.4,Sgt. Pepper_s Lonely Hearts Club Band,1,27,6,0.01,0.87
+I Want It All,clean,10.0,54.2,I Want It All,1,608,6,0.01,0.83
+I Want It All,10.0,10.0,54.2,I Want It All,1,94,7,0.01,0.84
+I Want It All,0.0,10.0,54.2,I Want It All,1,13,7,0.01,0.81
+You Really Got A Hold On Me,clean,10.0,152.8,You Really Got A Hold On Me,1,555,5,0.02,0.83
+You Really Got A Hold On Me,10.0,10.0,152.8,You Really Got A Hold On Me,1,50,7,0.02,0.82
+You Really Got A Hold On Me,0.0,10.0,152.8,You Really Got A Hold On Me,1,17,7,0.02,0.97
+Bohemian Rhapsody,clean,10.0,206.6,Bohemian Rhapsody,1,525,7,0.03,0.75
+Bohemian Rhapsody,10.0,10.0,206.6,Bohemian Rhapsody,1,53,6,0.03,0.83
+Bohemian Rhapsody,0.0,10.0,206.6,Bohemian Rhapsody,1,10,8,0.03,0.81
+Taxman,clean,10.0,85.2,Taxman,1,840,7,0.01,0.94
+Taxman,10.0,10.0,85.2,Taxman,1,143,6,0.01,0.82
+Taxman,0.0,10.0,85.2,Taxman,1,24,7,0.01,0.82
+Eight Days A Week,clean,10.0,17.4,Eight Days A Week,1,875,6,0.05,0.76
+Eight Days A Week,10.0,10.0,17.4,Eight Days A Week,1,71,6,0.05,0.77
+Eight Days A Week,0.0,10.0,17.4,Eight Days A Week,1,23,7,0.05,0.79
+I_ve Got A Feeling,clean,10.0,30.6,I_ve Got A Feeling,1,2224,6,0.0,0.85
+I_ve Got A Feeling,10.0,10.0,30.6,I_ve Got A Feeling,1,122,8,0.0,0.8
+I_ve Got A Feeling,0.0,10.0,30.6,I_ve Got A Feeling,1,25,7,0.0,0.82
+Two Of Us,clean,10.0,121.8,Two Of Us,1,1037,6,0.04,0.82
+Two Of Us,10.0,10.0,121.8,Two Of Us,1,81,7,0.04,1.0
+Two Of Us,0.0,10.0,121.8,Two Of Us,1,19,7,0.04,0.91
+Help!,clean,10.0,96.6,Help!,1,1785,6,0.02,0.85
+Help!,10.0,10.0,96.6,Help!,1,133,6,0.02,0.86
+Help!,0.0,10.0,96.6,Help!,1,24,7,0.02,0.8
+Drive My Car,clean,10.0,93.1,Drive My Car,1,787,6,0.07,0.84
+Drive My Car,10.0,10.0,93.1,Drive My Car,1,85,7,0.07,0.77
+Drive My Car,0.0,10.0,93.1,Drive My Car,1,10,8,0.07,0.77
+I Want To Hold Your Hand,clean,10.0,20.7,I Want To Hold Your Hand,1,628,7,0.06,0.79
+I Want To Hold Your Hand,10.0,10.0,20.7,I Want To Hold Your Hand,1,63,6,0.06,0.8
+I Want To Hold Your Hand,0.0,10.0,20.7,I Want To Hold Your Hand,1,28,8,0.06,0.77
+With A Little Help From My Friends,clean,10.0,57.3,With A Little Help From My Friends,1,320,8,0.06,0.76
+With A Little Help From My Friends,10.0,10.0,57.3,With A Little Help From My Friends,1,51,6,0.06,0.8
+With A Little Help From My Friends,0.0,10.0,57.3,With A Little Help From My Friends,1,9,7,0.06,0.84
+Back In The U.S.S.R.,clean,10.0,104.9,Back In The U.S.S.R.,1,2193,6,0.06,0.78
+Back In The U.S.S.R.,10.0,10.0,104.9,Back In The U.S.S.R.,1,102,7,0.06,0.77
+Back In The U.S.S.R.,0.0,10.0,104.9,Back In The U.S.S.R.,1,13,7,0.06,0.78
+Don_t Stop Me Now,clean,10.0,110.7,Don_t Stop Me Now,1,1136,6,0.06,0.86
+Don_t Stop Me Now,10.0,10.0,110.7,Don_t Stop Me Now,1,196,6,0.06,0.8
+Don_t Stop Me Now,0.0,10.0,110.7,Don_t Stop Me Now,1,22,7,0.06,0.78
+Blackbird,clean,10.0,23.7,Blackbird,1,394,6,0.06,0.75
+Blackbird,10.0,10.0,23.7,Blackbird,1,11,8,0.06,0.76
+Blackbird,0.0,10.0,23.7,Blackbird,1,10,8,0.06,0.78
+Under Pressure,clean,10.0,208.3,Under Pressure,1,611,6,0.07,0.73
+Under Pressure,10.0,10.0,208.3,Under Pressure,1,102,6,0.07,0.77
+Under Pressure,0.0,10.0,208.3,Under Pressure,1,21,7,0.07,0.98
+We Are The Champions,clean,10.0,63.3,We Are The Champions,1,1578,5,0.1,0.88
+We Are The Champions,10.0,10.0,63.3,We Are The Champions,1,56,6,0.1,1.04
+We Are The Champions,0.0,10.0,63.3,We Are The Champions,1,9,8,0.1,0.82
+The Long And Winding Road,clean,10.0,205.5,The Long And Winding Road,1,2488,7,0.06,1.0
+The Long And Winding Road,10.0,10.0,205.5,The Long And Winding Road,1,53,9,0.06,0.91
+The Long And Winding Road,0.0,10.0,205.5,A Day In The Life,0,10,10,31.86,0.89
+Hey Jude,clean,10.0,154.6,Hey Jude,1,545,8,0.01,0.89
+Hey Jude,10.0,10.0,154.6,Hey Jude,1,42,7,0.01,0.95
+Hey Jude,0.0,10.0,154.6,Hey Jude,1,10,8,0.01,1.07
+Never Gonna Give You Up,clean,10.0,109.4,Never Gonna Give You Up,1,2295,6,0.04,0.79
+Never Gonna Give You Up,10.0,10.0,109.4,Never Gonna Give You Up,1,193,7,0.04,0.78
+Never Gonna Give You Up,0.0,10.0,109.4,Never Gonna Give You Up,1,24,6,0.04,0.79
+While My Guitar Gently Weeps,clean,10.0,169.3,While My Guitar Gently Weeps,1,690,6,0.09,0.84
+While My Guitar Gently Weeps,10.0,10.0,169.3,While My Guitar Gently Weeps,1,94,8,0.09,0.84
+While My Guitar Gently Weeps,0.0,10.0,169.3,While My Guitar Gently Weeps,1,15,9,0.09,0.79
+Can_t Buy Me Love,clean,10.0,17.4,Can_t Buy Me Love,1,551,7,0.03,0.8
+Can_t Buy Me Love,10.0,10.0,17.4,Can_t Buy Me Love,1,45,7,0.03,0.8
+Can_t Buy Me Love,0.0,10.0,17.4,A Hard Day_s Night,0,7,7,64.17,0.77
+She Said She Said,clean,10.0,113.4,She Said She Said,1,976,8,0.02,1.1
+She Said She Said,10.0,10.0,113.4,She Said She Said,1,89,7,0.02,0.8
+She Said She Said,0.0,10.0,113.4,She Said She Said,1,34,7,0.02,0.85
+I Am The Walrus,clean,10.0,146.4,I Am The Walrus,1,1037,7,0.03,0.83
+I Am The Walrus,10.0,10.0,146.4,I Am The Walrus,1,110,6,0.03,0.9
+I Am The Walrus,0.0,10.0,146.4,I Am The Walrus,1,17,8,0.03,0.82
+Day Tripper,clean,10.0,60.3,Day Tripper,1,734,6,0.09,0.82
+Day Tripper,10.0,10.0,60.3,Day Tripper,1,105,7,0.09,0.95
+Day Tripper,0.0,10.0,60.3,Day Tripper,1,20,7,0.09,0.79
+We Will Rock You,clean,10.0,109.5,We Will Rock You,1,684,6,0.1,0.87
+We Will Rock You,10.0,10.0,109.5,We Will Rock You,1,39,6,0.1,0.83
+We Will Rock You,0.0,10.0,109.5,We Will Rock You,1,9,7,0.1,0.8
+Get Back,clean,10.0,46.1,Get Back,1,614,7,0.05,0.78
+Get Back,10.0,10.0,46.1,Get Back,1,54,6,0.05,0.81
+Get Back,0.0,10.0,46.1,Get Back,1,23,7,0.05,0.8
+Something,clean,10.0,55.2,Something,1,578,6,0.03,0.75
+Something,10.0,10.0,55.2,Something,1,24,7,0.03,0.79
+Something,0.0,10.0,55.2,Crazy Little Thing Called Love,0,8,8,89.37,0.79
+I_ll Follow The Sun,clean,10.0,35.0,I_ll Follow The Sun,1,741,6,0.02,0.77
+I_ll Follow The Sun,10.0,10.0,35.0,I_ll Follow The Sun,1,27,7,0.02,0.87
+I_ll Follow The Sun,0.0,10.0,35.0,I_ll Follow The Sun,1,15,8,0.02,0.8
+Norwegian Wood (This Bird Has Flown),clean,10.0,36.0,Norwegian Wood (This Bird Has Flown),1,414,7,0.03,0.82
+Norwegian Wood (This Bird Has Flown),10.0,10.0,36.0,Norwegian Wood (This Bird Has Flown),1,51,7,0.03,0.79
+Norwegian Wood (This Bird Has Flown),0.0,10.0,36.0,Norwegian Wood (This Bird Has Flown),1,13,7,0.03,0.82
+I Saw Her Standing There,clean,10.0,156.3,I Saw Her Standing There,1,505,6,0.06,0.84
+I Saw Her Standing There,10.0,10.0,156.3,I Saw Her Standing There,1,79,7,0.06,0.87
+I Saw Her Standing There,0.0,10.0,156.3,I Saw Her Standing There,1,13,8,0.06,0.8
+Killer Queen,clean,10.0,35.5,Killer Queen,1,774,7,0.08,0.78
+Killer Queen,10.0,10.0,35.5,Killer Queen,1,92,7,0.08,0.82
+Killer Queen,0.0,10.0,35.5,Killer Queen,1,24,8,0.08,0.84
+Penny Lane,clean,10.0,6.3,Penny Lane,1,1026,12,0.07,0.83
+Penny Lane,10.0,10.0,6.3,Penny Lane,1,54,7,0.07,0.81
+Penny Lane,0.0,10.0,6.3,Penny Lane,1,11,7,51.33,0.9
+Radio Ga Ga,clean,10.0,233.1,Radio Ga Ga,1,599,6,0.08,0.86
+Radio Ga Ga,10.0,10.0,233.1,Radio Ga Ga,1,59,6,0.08,0.8
+Radio Ga Ga,0.0,10.0,233.1,Radio Ga Ga,1,14,8,0.08,0.85
+Helter Skelter,clean,10.0,249.8,Helter Skelter,1,916,6,0.02,0.85
+Helter Skelter,10.0,10.0,249.8,Helter Skelter,1,78,7,0.02,1.12
+Helter Skelter,0.0,10.0,249.8,Helter Skelter,1,15,8,0.02,0.99
+Across The Universe,clean,10.0,98.9,Across The Universe,1,952,7,0.07,1.34
+Across The Universe,10.0,10.0,98.9,Across The Universe,1,65,6,0.07,0.93
+Across The Universe,0.0,10.0,98.9,Across The Universe,1,13,7,0.07,0.82
+Let It Be,clean,10.0,181.3,Let It Be,1,251,6,0.09,0.84
+Let It Be,10.0,10.0,181.3,Let It Be,1,33,7,0.09,0.78
+Let It Be,0.0,10.0,181.3,Let It Be,1,8,7,0.09,0.94
+Yesterday,clean,10.0,13.1,Yesterday,1,1672,7,0.06,0.9
+Yesterday,10.0,10.0,13.1,Yesterday,1,47,7,0.06,0.83
+Yesterday,0.0,10.0,13.1,Yesterday,1,10,7,0.06,1.02
+In My Life,clean,10.0,17.1,In My Life,1,978,5,0.09,0.79
+In My Life,10.0,10.0,17.1,In My Life,1,66,7,0.09,0.83
+In My Life,0.0,10.0,17.1,In My Life,1,15,7,0.09,0.79

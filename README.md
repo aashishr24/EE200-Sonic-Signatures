@@ -117,6 +117,25 @@ The app will open at `http://localhost:8501` with the pre-built `song_database.p
   - Why pitch shifts defeat the system
   - Suggested improvements
 
+## Evaluation
+
+Random clips were cut from each of the 50 indexed songs, white Gaussian noise was added at a set SNR, and each clip was identified against the shipped database (`python evaluate.py --songs 50 --clip 10 --snr 10 0`).
+
+| Condition | Accuracy | Median query time |
+|---|---|---|
+| 10 s clip, clean | 50/50 (100%) | 0.83 s |
+| 10 s clip, SNR 10 dB | 49/50 (98%) | 0.82 s |
+| 10 s clip, SNR 0 dB | 46/50 (92%) | 0.82 s |
+| 5 s clip, clean | 50/50 (100%) | 0.41 s |
+| 5 s clip, SNR 0 dB | 29/50 (58%) | 0.40 s |
+| 5 s clip, SNR -5 dB | 10/50 (20%) | 0.40 s |
+
+![Accuracy vs SNR](accuracy_vs_snr.png)
+
+Per-clip results: `eval_results.csv` (10 s run) and `eval5_results.csv` (5 s run).
+
+Limitations: clips are cut from the indexed files with synthetic noise (not recorded over a speaker), and pitch shifts defeat exact hashing.
+
 ## Technical Details
 
 ### Spectrogram Parameters
