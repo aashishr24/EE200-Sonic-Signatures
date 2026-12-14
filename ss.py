@@ -148,7 +148,7 @@ with tab1:
             st.metric("Avg FPs per Song", int(avg_fps))
         st.divider()
 
-    st.subheader("➕ Add your own songs (optional)")
+    st.subheader("Expand the library")
     # File upload
     uploaded_files = st.file_uploader(
         "Upload audio files",
