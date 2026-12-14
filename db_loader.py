@@ -29,7 +29,6 @@ def load_or_build_database():
             with open(DATABASE_CACHE, 'rb') as f:
                 database = pickle.load(f)
             if database:
-                st.sidebar.success(f"📦 Loaded pre-indexed database ({len(database)} songs)")
                 return database
         except Exception as e:
             st.sidebar.warning(f"Could not load cached database ({e}); rebuilding...")

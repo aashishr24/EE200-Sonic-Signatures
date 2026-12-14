@@ -29,7 +29,7 @@ header[data-testid="stHeader"]{background:transparent;}
 
 /* hero */
 .hero{padding:6px 0 18px 0;}
-.hero-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.05;margin:0;
+.stMarkdown .hero-title, .hero-title{font-family:'Space Grotesk',sans-serif !important;font-weight:700 !important;font-size:clamp(2.4rem,6vw,3.8rem) !important;line-height:1.05 !important;margin:0 !important;display:block;
   background:linear-gradient(90deg,#fff 0%,#C9C2FF 45%,#22D3EE 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
 .hero-sub{color:var(--muted);font-size:1.05rem;margin:.7rem 0 1.1rem 0;max-width:62ch;}
 .chips{display:flex;flex-wrap:wrap;gap:10px;}
@@ -102,7 +102,7 @@ _n_songs = len(_db)
 _n_fps = sum(len(v) for v in _db.values()) if _db else 0
 st.markdown(f"""
 <div class="hero">
-  <p class="hero-title">Sonic Signatures</p>
+  <div class="hero-title">Sonic Signatures</div>
   <p class="hero-sub">A Shazam-style music identifier. It turns audio into spectrogram peaks, hashes pairs of
   peaks into fingerprints, and finds the song whose fingerprints line up in time.</p>
   <div class="chips">
