@@ -153,12 +153,6 @@ with tab1:
         st.divider()
 
     st.subheader("➕ Add your own songs (optional)")
-    st.info(
-        "The 50-song library is already loaded, so you don't need to upload it again. "
-        "Add just a few extra songs here (.wav or .mp3). Large batches can exceed the "
-        "free-tier memory limit; if the app ever crashes, reboot it and the library reloads automatically."
-    )
-
     # File upload
     uploaded_files = st.file_uploader(
         "Upload audio files",
