@@ -137,10 +137,6 @@ with tab1:
     st.header("Song library")
 
     if st.session_state.get('database'):
-        st.success(
-            f"Ready to go: the pre-indexed library of **{len(st.session_state.database)} songs** "
-            f"is loaded. Head to **Identify** or **Batch** and try a clip."
-        )
         col1, col2, col3 = st.columns(3)
         with col1:
             st.metric("Songs in DB", len(st.session_state.database))
